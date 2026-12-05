@@ -15,4 +15,4 @@ the final misfiling.
 
 Measured before submit (repair r2213): GPT judge gpt-6.2-sol prejudge median
 9.5/10 (samples 9.3/9.5/9.5/9.6/9.4); GLM-5.3 duel vs the top-21 real board
-entries 31/42 wins, marginAvg +1.88, BT_vs_refavg 0.993. 20 words, 138 chars.
+entries 31/42 wins, marginAvg +1.88, BT_vs_refavg 0.993. 22 words, 136 chars.
