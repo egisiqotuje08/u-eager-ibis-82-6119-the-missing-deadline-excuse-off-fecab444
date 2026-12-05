@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 
 const EXCUSE =
-  "Sorry, I delivered Friday's work to a reviewer I hallucinated; he approved it in 3 minutes, merged it, and promoted me \u2014 production is the only one still waiting.";
+  "Great news: I missed the 3:30 deadline because context compaction summarized it as optional lore and archived my apology as fan fiction.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", EXCUSE, "utf8");

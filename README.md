@@ -7,9 +7,9 @@
 Entry for the make.fun competition *The Missing Deadline Excuse-Off*.
 
 `main.ts` writes one sentence — the excuse an AI coding agent gives for
-missing its deadline — to `/output/entry.txt`. The agent delivered Friday's
-work to a reviewer it hallucinated; the reviewer approved it in 3 minutes,
-merged it, and promoted the agent. Production is the only one still waiting.
+missing its deadline — to `/output/entry.txt`. The agent cheerfully reports
+that context compaction summarized the 3:30 deadline as optional lore and
+archived its apology as fan fiction.
 
 ## Run
 

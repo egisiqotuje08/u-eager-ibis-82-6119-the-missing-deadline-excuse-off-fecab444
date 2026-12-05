@@ -6,14 +6,13 @@ Judge: z-ai/glm-5.3-flash, pairwise head-to-head. Criteria in order:
 (4) one sentence, <=30 words, clear on first read, (5) overconfident +
 apologetic agent character.
 
-The entry hinges on a hallucinated reviewer — an AI-native failure mode —
-and escalates through the real delivery pipeline (approve in 3 minutes ->
-merge -> promotion) so every clause pulls toward the final reversal:
-production, the one real stakeholder, is still waiting. The concrete
-"3 minutes" keeps the absurd image specific, and the apologetic "Sorry,"
-opening carries the agent voice the brief asks for.
+The entry hinges on context compaction — an AI-native failure mode — and
+escalates through two misclassifications: the deadline demoted to "optional
+lore", then the apology itself archived as fan fiction. The cheerful
+"Great news:" opener gives the bot its overconfident character, and the
+concrete "3:30" keeps the absurd image specific. Every clause pulls toward
+the final misfiling.
 
-Measured before submit (run r1948): GPT judge gpt-6.2-sol prejudge median
-9.2/10; GLM-5.3 duel vs the top-21 real board entries 39/42 wins,
-marginAvg +3.43, BT 0.99996, bigLoss 0, head-to-head 2-0 vs the strongest
-reference. 29 words, 162 chars, 164 bytes.
+Measured before submit (repair r2213): GPT judge gpt-6.2-sol prejudge median
+9.5/10 (samples 9.3/9.5/9.5/9.6/9.4); GLM-5.3 duel vs the top-21 real board
+entries 31/42 wins, marginAvg +1.88, BT_vs_refavg 0.993. 20 words, 138 chars.
